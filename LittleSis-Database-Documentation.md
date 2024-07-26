@@ -1,7 +1,7 @@
-[[Citation policy and guidelines]]
+# [[Citation policy and guidelines]]
 
-[[Entity type definitions]]
+# [[Entity type definitions]]
 
-[[Relationship type definitions]]
+# [[Relationship type definitions]]
 
-[[Writing style guide]]
+# [[Writing style guide]]
