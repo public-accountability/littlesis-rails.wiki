@@ -1,8 +1,6 @@
-# Entity Types
+# Person
 
-## Person
-
-### Data Model
+## Data Model
 
 | Field | Description |
 | --- | --- |
@@ -23,7 +21,7 @@
 | Location | |
 
 
-### Subtypes
+## Subtypes
 
 Persons can have multiple subtypes.
 
@@ -39,9 +37,9 @@ Persons can have multiple subtypes.
 | Public Intellectual | |
 | Public Official | |
 
-## Organization
+# Organization
 
-### Data Model
+## Data Model
 
 | Field | Description |
 | --- | --- |
@@ -53,7 +51,7 @@ Persons can have multiple subtypes.
 | Website | |
 | Location | |
 
-### Subtypes
+## Subtypes
 
 Organizations can be multiple subtypes.
 
