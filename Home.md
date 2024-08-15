@@ -11,6 +11,9 @@ Welcome to LittleSis Documentation
 
 # [[Relationship type definitions]]
 
+* [[Adding Relationships | Relationship type definitions#adding-relationships]]
+* [[Profile Page | Relationship type definitions#profile-page]]
+
 # [[Citation policy and guidelines]]
 
 # [[Writing style guide]]
