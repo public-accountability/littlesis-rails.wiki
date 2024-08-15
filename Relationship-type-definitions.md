@@ -2,18 +2,18 @@
 
 | Relationship Type | Description | Person -> Org | Person -> Person | Org -> Org | Org -> Person |
 | --- | --- | --- | --- | --- | --- |
-| Position | Current and previous paid, board, leadership or volunteer positions, i.e. John Smith works at Goldman Sachs, used to work at JP Morgan Chase, is on the board of University of Chicago.  | x | x | | |
-| Education | Where they attended school. | x | | | |
-| Membership | Belonging to a club or social organization, religious organization, not for board memberships, a company belonging to a trade organization but not on leadership board. | x | | x | |
-| Family | Familial connections. | | x | | |
-| Donation | Charitable or political funds given or received. | x | x | x | x |
-| Transaction | Funds exchanged for services or products. | x | x | x | x |
-| Lobbying | DEPRECATED |  |  |  |  |
-| Social | Social connections. | | x | | |
-| Professional | Professional connections. | | x | | |
-| Ownership | When one entity owns or controls another entity. | x | | x | |
-| Hierarchy | Showing relationships between corp and its subsidiaries and parent organizations. | | | x | |
-| Generic | Endorsements, etc. | x | x | x | x |
+| Position | When a person has a place in an organizational hierarchy, usually carrying a title. Positions can be paid or unpaid. Examples - CEO, Director, Trustee, Chief Counsel, Professor, etc.  | x | x | | |
+| Education | When a person attends a school or educational program as a student. | x | | | |
+| Membership | When a person is a member of a membership organization, but doesn’t hold a position, or when an organization is a member of a larger coalition or association. Examples - AFL-CIO, NRA, National Association of Manufacturers, etc. | x | | x | |
+| Family | When two people are part of the same family. Examples - children, spouses, cousins, siblings, etc | | x | | |
+| Donation | A gift transfer of money, goods, or services with nothing due in return. Examples - political funding, contributions to charities, government grants, prizes. | x | x | x | x |
+| Transaction | An exchange of money, goods, or services of about equal value. Examples - purchases, consulting, contract work, accounting, trades, etc. | x | x | x | x |
+| Lobbying | DEPRECATED? When an organization directly lobbies a government agency or official. Examples - organization that employs lobbyists in-house, lobbying firm hired by an organization. |  |  |  |  |
+| Social | When two people are socially acquainted. Examples - friends, rivals, lovers, tennis partners, etc. | | x | | |
+| Professional | When two people have a direct working or business relationship. Examples - co-writers, business partners, mentors, etc.  | | x | | |
+| Ownership | When a person or organization has full or partial ownership of an organization. Examples - sole proprietor, limited partners, shareholders, etc. | x | | x | |
+| Hierarchy | When an organization is the parent or child of another organization. Examples - foundation, lobbying arm, political arm, etc. | | | x | |
+| Generic | A generic type for affiliations that do not fit into any of the regular types of relationships, e.g. endorsements. | x | x | x | x |
 
 # Frontend
 
