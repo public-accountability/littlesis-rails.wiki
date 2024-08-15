@@ -1,4 +1,4 @@
-# Backend
+# Adding Relationships 
 
 | Relationship Type | Description | Person -> Org | Person -> Person | Org -> Org | Org -> Person |
 | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@
 | Hierarchy | When an organization is the parent or child of another organization. Examples - foundation, lobbying arm, political arm, etc. | | | x | |
 | Generic | A generic type for affiliations that do not fit into any of the regular types of relationships, e.g. endorsements. | x | x | x | x |
 
-# Frontend
+# Profile Page
 
 | Section | Relationship Type |
 | --- | --- |
@@ -25,10 +25,10 @@
 | Positions | Position |
 | In the Office of | Position AND If the relationship entity category is Person |
 | Government Positions | Position AND If the relationship entity category is GovernmentBody |
-| Donors | Donation |
-| Donations | Donation |
-| Federal Election Campaign Contributions | Donation |
-| Campaign Donors | Donation |
+| Donors | Donation AND if the relationship entity category is Person? Or does it depend on the direction of the relationship? |
+| Donations | Donation AND if the relationship entity category is Organization? Or does it depend on the direction of the relationship? |
+| Federal Election Campaign Contributions | Donation AND ... |
+| Campaign Donors | Donation AND ... |
 | Holdings | Ownership |
 | Memberships | Membership, OR Position AND Will also use is_member checkbox |
 | Family | Family |
@@ -36,3 +36,5 @@
 | Schools | Education |
 | Social | Social |
 | Miscellaneous Relationships | Generic |
+
+Where do Professional and Heirarchy relationships end up on the profile page?
